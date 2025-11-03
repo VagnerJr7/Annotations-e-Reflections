@@ -1,0 +1,41 @@
+package exercicioAnotacao;
+
+import java.lang.annotation.Annotation;
+
+@AnotacaoT(username = "Vagner", email = "junio@email", password = 105)
+public class TableComAnotacao {
+	
+	public static void main(String[] args) {
+		AnotacaoT ano = new AnotacaoT() {
+			
+			@Override
+			public Class<? extends Annotation> annotationType() {
+				// TODO Auto-generated method stub
+				return null;
+			}
+			
+			@Override
+			public String username() {
+				// TODO Auto-generated method stub
+				return null;
+			}
+			
+			@Override
+			public long password() {
+				// TODO Auto-generated method stub
+				return 0;
+			}
+			
+			@Override
+			public String email() {
+				// TODO Auto-generated method stub
+				return null;
+			}
+		};
+		
+		Class clazz = ano.getClass();
+		System.out.println(clazz);
+		
+	}
+
+}

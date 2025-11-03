@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\Vagner Pereira\OneDrive\Área de Trabalho\ClassesJavaEbac\AnotacoeseExcecoesMod18\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3191066944.index
+440715281.index

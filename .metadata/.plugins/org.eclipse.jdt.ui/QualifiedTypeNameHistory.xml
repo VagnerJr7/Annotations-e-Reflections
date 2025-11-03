@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="anotacao.ClasseComAnotacao"/>
+    <fullyQualifiedTypeName name="anotacao.PrimeiraAnotacao"/>
+    <fullyQualifiedTypeName name="exceptions.ClienteNaoEncontradoException"/>
+    <fullyQualifiedTypeName name="exceptions.ClienteService"/>
+    <fullyQualifiedTypeName name="javax.swing.JOptionPane"/>
+    <fullyQualifiedTypeName name="exceptions.ClienteDAO"/>
+    <fullyQualifiedTypeName name="java.lang.Throwable"/>
+    <fullyQualifiedTypeName name="exceptions.ClienteNaoEncontrado2Exception"/>
+    <fullyQualifiedTypeName name="java.lang.annotation.Documented"/>
+    <fullyQualifiedTypeName name="java.lang.annotation.Retention"/>
+    <fullyQualifiedTypeName name="java.lang.annotation.Target"/>
+    <fullyQualifiedTypeName name="exercicioAnotacao.AnotacaoT"/>
+</qualifiedTypeNameHistroy>

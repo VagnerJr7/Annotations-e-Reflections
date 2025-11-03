@@ -1,0 +1,11 @@
+package exercicioAnotacao;
+
+@AnotacaoT(username = "Vagner", email = "junio@email", password = 105)
+public class TableComAnotacao {
+	
+	public static void main(String[] args) {
+		Class clazz = AnotacaoT.class;
+		System.out.println(clazz);
+	}
+
+}
